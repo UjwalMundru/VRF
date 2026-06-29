@@ -1,0 +1,25 @@
+[
+  {
+    "name":"VRF E-Pro 350",
+    "description":"Electric city mobility vehicle",
+    "image":"images/VRF E-Pro 350.png"
+  },
+
+  {
+    "name":"VRF City Auto",
+    "description":"Passenger auto vehicle",
+    "image":"images/D345-Super.png"
+  },
+
+  {
+    "name":"VRF Loader X",
+    "description":"Heavy-duty cargo vehicle",
+    "image":"images/Loader-X.png"
+  },
+
+  {
+    "name":"VRF Fleet 4x2",
+    "description":"Commercial pickup vehicle",
+    "image":"images/D345-Super.png"
+  }
+]
